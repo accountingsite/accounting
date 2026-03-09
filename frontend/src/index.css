@@ -1,0 +1,57 @@
+/* Base/reset styles and CSS variables */
+:root {
+  font-family: 'Mulish', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Hero / design palette */
+  --color-bg: #f5f2ed;
+  --color-teal: #2d403d;
+  --color-teal-light: #3a524f;
+  --color-accent: #e08a98;
+  --color-accent-hover: #cf7584;
+  --color-card-gray: #e8e6e3;
+  --color-text-on-dark: #ffffff;
+  --color-text-muted: #6b7280;
+  --color-text-dark: #111827;
+  --color-bg-services: #ebe9e2;
+  --color-testimonial-card: #f5ebed;
+  --radius-lg: 1.5rem;
+  --radius-md: 0.75rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  color: var(--color-text-dark);
+}
+
+a {
+  font-weight: 500;
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
